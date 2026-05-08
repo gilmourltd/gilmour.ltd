@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Services on Gilmour Technologies Ltd</title>
+    <link>https://gilmour.ltd/services/</link>
+    <description>Recent content in Services on Gilmour Technologies Ltd</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
+    <lastBuildDate>Mon, 15 Apr 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://gilmour.ltd/services/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Free Support</title>
+      <link>https://gilmour.ltd/services/free/</link>
+      <pubDate>Mon, 15 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://gilmour.ltd/services/free/</guid>
+      <description>Quick Questions If we can solve your problem by phone or remote support in &amp;lt;10 minutes or 2 emails, it’s on the house!
+Hardware Recommendations Whether you’re building a new home theater PC or rolling out new computers for all your employees, we can help you find the best way to spend your hard earned cash.
+Basic Monitoring The gilmour.ltd/Kabuto program scans your system every 6 hours and notifies you if it sees a problem.</description>
+    </item>
+    
+    <item>
+      <title>Network Design, Installation, and Configuration</title>
+      <link>https://gilmour.ltd/services/network/</link>
+      <pubDate>Mon, 15 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://gilmour.ltd/services/network/</guid>
+      <description>Are you unsure what network gear you need to setup your home network? Does your WiFi drop in certain areas of your property? Is your internet connection slower than you think it should be? Do you want to be able to share printers and files, but you have no idea where to start? Are you concerned that your network might be insecure?
+Gilmour Technologies can build a high-quality secure network for you from scratch or tweak your existing network gear so it operates at maximum capacity.</description>
+    </item>
+    
+    <item>
+      <title>Remote Support for Desktops, Laptops, and Mobile Devices</title>
+      <link>https://gilmour.ltd/services/remote/</link>
+      <pubDate>Mon, 15 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://gilmour.ltd/services/remote/</guid>
+      <description>When your computer breaks, your usual options are to take it somewhere and leave it with a stranger or allow a stranger into your home after paying an exorbitant service fee. But not with Remote Support!
+Remote support allows our technicians to repair your computer without interrupting your life. We control your mouse and keyboard from our office while your computer remains sitting safely in your home. We save you time and eliminate costly travel.</description>
+    </item>
+    
+    <item>
+      <title>Smart Home Design, Installation, and Configuration</title>
+      <link>https://gilmour.ltd/services/smarthome/</link>
+      <pubDate>Mon, 15 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://gilmour.ltd/services/smarthome/</guid>
+      <description>Home automation is the next step in technology becoming more integrated into our everyday lives. While some products are being sold to the consumer as ‘plug and play&#39; items, the truth is that many need professional installation to ensure that they are configured correctly and work properly.
+Gilmour Technologies will help you navigate the complex web of hubs and routers and smart assistants and set up a smart home that works for you.</description>
+    </item>
+    
+  </channel>
+</rss>

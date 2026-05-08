@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Maintenance Plans on Gilmour Technologies Ltd</title>
+    <link>https://gilmour.ltd/maintenance/</link>
+    <description>Recent content in Maintenance Plans on Gilmour Technologies Ltd</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
+    <lastBuildDate>Wed, 10 Apr 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://gilmour.ltd/maintenance/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Maintenance &#43; Protection - $15/month</title>
+      <link>https://gilmour.ltd/maintenance/protection/</link>
+      <pubDate>Wed, 10 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://gilmour.ltd/maintenance/protection/</guid>
+      <description>Includes all features from the Proactive Maintenance Plan plus:### Emsisoft Anti-Malware###  Lightweight protection that includes the following components:  Behavior Blocker File Guard Surf Protection    25% Off Remote Support!### </description>
+    </item>
+    
+    <item>
+      <title>Proactive Maintenance - $10/month</title>
+      <link>https://gilmour.ltd/maintenance/proactive/</link>
+      <pubDate>Wed, 10 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://gilmour.ltd/maintenance/proactive/</guid>
+      <description>Everything in the Basic Maintenance Plan plus:### Proactive Health Warning Alert###  We will notify you when there’s something important happening with your computer that warrants your attention.
+ Ensuring your operating system (Windows/macOS) is up to date###  The most common ransomware attacks are easily stopped by computers that are fully updated.
+ Ensuring popular software (Office/Flash/Java/Reader/etc.) is up to date  Popular software is updated almost as frequently as your operating system.</description>
+    </item>
+    
+    <item>
+      <title>Basic Passive Monitoring - $0/month</title>
+      <link>https://gilmour.ltd/maintenance/basic/</link>
+      <pubDate>Wed, 10 Apr 2019 00:00:00 +0000</pubDate>
+      
+      <guid>https://gilmour.ltd/maintenance/basic/</guid>
+      <description>24/7 Help Ticket Form  Connect with us even if you can’t open a web browser or send an email!
+ Health Warning Pop-up Alerts###  Anti-Virus Health
+Windows Crashes
+Low Hard Drive Space
+Application Crashes
+Hardware Health
+Hard Drive Fragmentation
+Hard Drive Health
+Firewall Health
+ Tech Connector Remote Software###  Allow us to repair your computer remotely.
+ 10% Off Remote Support### </description>
+    </item>
+    
+  </channel>
+</rss>
