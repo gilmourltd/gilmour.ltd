@@ -44,6 +44,10 @@ jobs:
           HUGO_ENV: production
           TZ: America/New_York
         run: hugo --gc --minify
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
   deploy:
     environment:
       name: github-pages
