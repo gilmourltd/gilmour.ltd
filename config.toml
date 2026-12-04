@@ -15,7 +15,6 @@ enableEmoji = true  # Shorthand emojis in content files - https://gohugo.io/func
 
 [author]
   name = "gilmour.ltd"
-
 [blackfriday]
   # hrefTargetBlank = true
   # noreferrerLinks = true
@@ -58,6 +57,9 @@ enableEmoji = true  # Shorthand emojis in content files - https://gohugo.io/func
   [[params.social]]
     name = "facebook"
     url = "https://facebook.com/gilmourltd"
+
+  [params.author]
+    name = "gilmour.ltd"
 
 [menu]
 
